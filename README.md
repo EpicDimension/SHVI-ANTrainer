@@ -1,4 +1,4 @@
-# Advanced Native Trainer (`SHVI-ANTrainer`) — `v0.1.6`
+# Advanced Native Trainer — `v0.1.6`
 
 >
 > **Companion App:** [Interactive Map Companion App](https://gta.bvidda.net)
